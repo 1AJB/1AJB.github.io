@@ -142,9 +142,11 @@
     padding: 24px;
     text-decoration: none;
     display: block;
-    max-width: 420px;
+    max-width: none;
     transition: border-color 0.15s, box-shadow 0.15s;
   }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
 
   .project-card:hover {
     border-color: var(--blue);
@@ -223,6 +225,7 @@
   <div class="section-label">Projects</div>
   <h2>Lab Write-Ups</h2>
 
+  <div class="cards">
   <a href="AD-Homelab/index.html" class="project-card">
     <div class="card-icon">🖥️</div>
     <div class="card-title">Active Directory Home Lab</div>
@@ -236,6 +239,21 @@
     </div>
     <div class="arrow">Read write-up →</div>
   </a>
+
+  <a href="ServiceNow-Entra-Automation/index.html" class="project-card">
+    <div class="card-icon">☁️</div>
+    <div class="card-title">ServiceNow + Entra ID Automation</div>
+    <div class="card-desc">Built a Python integration that turns a ServiceNow incident into a Microsoft Entra ID user account through the Graph API, then resolves the ticket automatically.</div>
+    <div class="card-tags">
+      <span class="card-tag">ServiceNow</span>
+      <span class="card-tag">Entra ID</span>
+      <span class="card-tag">Graph API</span>
+      <span class="card-tag">Python</span>
+      <span class="card-tag">OAuth 2.0</span>
+    </div>
+    <div class="arrow">Read write-up →</div>
+  </a>
+  </div>
 </div>
 
 </body>
